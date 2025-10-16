@@ -1,4 +1,4 @@
-#📝 Issue: Báo cáo công việc ngày 6/10/2025
+# 📝 Issue: Báo cáo công việc ngày 6/10/2025
 👥 Nhóm thực hiện: Nhóm OOP_N04_25_26 — (Minh Ánh, Đức Anh, Hải An, …)
 🧠 Mô tả công việc:
 
@@ -10,7 +10,7 @@ Phát triển giao diện chính tương ứng cho phần lõi trên — giao di
 
 Cùng nhau test tính năng, kiểm tra logic, và đồng bộ lại project sau khi hoàn tất phần giao diện và xử lý backend.
 
-##🧩 Kết quả đạt được:
+## 🧩 Kết quả đạt được:
 
 Hoàn thành cơ bản phần lõi của ứng dụng (controller, model, CRUD).
 
@@ -26,7 +26,7 @@ Hình ảnh chạy fontend:
 
 <img width="2557" height="1368" alt="Image" src="https://github.com/user-attachments/assets/b2c94c2e-e8fa-4451-9dbe-615947269e6e" />
 
-##🚀 Kế hoạch tiếp theo:
+## 🚀 Kế hoạch tiếp theo:
 
 Tối ưu code, tách cấu trúc project rõ ràng hơn (frontend/backend).
 
@@ -34,7 +34,7 @@ Bổ sung tính năng phụ (login, CRUD mở rộng, v.v.).
 
 Viết báo cáo mô tả các module đã hoàn thành.
 
-##💬 Ghi chú thêm:
+## 💬 Ghi chú thêm:
 
 Buổi làm việc có không khí teamwork rất tốt 😎
 Mọi người phối hợp qua Discord hiệu quả, cùng debug trực tiếp và thống nhất cách đặt cấu trúc project.
